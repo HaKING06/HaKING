@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
   "total_games": 275,
-  "total_hours": "2,219h",
+  "total_hours": "2,222h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 18880,
+      "playtime_minutes": 18887,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -160,6 +160,12 @@
       "icon_hash": "8231f43d3dd47fb4b4111fd6bd4a849e73eb0520"
     },
     {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "playtime_minutes": 1490,
+      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
+    },
+    {
       "appid": 1888930,
       "name": "The Last of Us™ Part I",
       "playtime_minutes": 1389,
@@ -170,12 +176,6 @@
       "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
       "playtime_minutes": 1337,
       "icon_hash": "62dd5c627664df1bcabc47727c7dcd7ccab353e9"
-    },
-    {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V Enhanced",
-      "playtime_minutes": 1308,
-      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
     },
     {
       "appid": 1665460,
@@ -1664,7 +1664,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 18880,
+      "playtime_minutes": 18887,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1704,10 +1704,10 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "ONLINE",
+  "system_status": "OFFLINE",
   "account_value_usd": 2180,
   "account_value_list_usd": 3848,
   "account_value_priced_apps": 247,
   "account_value_region": "TR",
-  "updated_at": "2026-11-28T18:03:33Z"
+  "updated_at": "2026-11-28T23:53:01Z"
 }
