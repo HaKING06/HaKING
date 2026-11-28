@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 275,
-  "total_hours": "2,216h",
+  "total_hours": "2,219h",
   "games": [
     {
       "appid": 730,
@@ -27,7 +27,7 @@
     {
       "appid": 3405690,
       "name": "EA SPORTS FC™ 26",
-      "playtime_minutes": 6004,
+      "playtime_minutes": 6071,
       "icon_hash": "8bc71e018a346f575c4b1bc6ed42a06c15e8e454",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159"
     },
@@ -174,7 +174,7 @@
     {
       "appid": 3240220,
       "name": "Grand Theft Auto V Enhanced",
-      "playtime_minutes": 1196,
+      "playtime_minutes": 1308,
       "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
     },
     {
@@ -823,7 +823,7 @@
       "appid": 666960,
       "name": "Cowboy's Adventure",
       "playtime_minutes": 0,
-      "icon_hash": "a0808ae7e3d7bdd81177d3a6e71d4cc431e75a66"
+      "icon_hash": "a46d7f05444492778e69d47eb510f1d73b811beb"
     },
     {
       "appid": 1269500,
@@ -1685,7 +1685,7 @@
     {
       "appid": 3405690,
       "name": "EA SPORTS FC™ 26",
-      "playtime_minutes": 6004,
+      "playtime_minutes": 6071,
       "icon_hash": "8bc71e018a346f575c4b1bc6ed42a06c15e8e454",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159"
     },
@@ -1705,9 +1705,9 @@
     }
   ],
   "system_status": "ONLINE",
-  "account_value_usd": 2222,
+  "account_value_usd": 2180,
   "account_value_list_usd": 3848,
   "account_value_priced_apps": 247,
   "account_value_region": "TR",
-  "updated_at": "2026-11-28T09:56:41Z"
+  "updated_at": "2026-11-28T18:03:33Z"
 }
