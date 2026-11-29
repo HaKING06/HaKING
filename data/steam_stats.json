@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 275,
-  "total_hours": "2,222h",
+  "total_hours": "2,224h",
   "games": [
     {
       "appid": 730,
@@ -148,6 +148,12 @@
       "icon_hash": "161afab3c9f725f593635723cc64a7fbeb324ead"
     },
     {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "playtime_minutes": 1584,
+      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
+    },
+    {
       "appid": 1593500,
       "name": "God of War",
       "playtime_minutes": 1565,
@@ -158,12 +164,6 @@
       "name": "Far Cry® 3",
       "playtime_minutes": 1514,
       "icon_hash": "8231f43d3dd47fb4b4111fd6bd4a849e73eb0520"
-    },
-    {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V Enhanced",
-      "playtime_minutes": 1490,
-      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
     },
     {
       "appid": 1888930,
@@ -1704,10 +1704,10 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "ONLINE",
-  "account_value_usd": 2180,
+  "system_status": "OFFLINE",
+  "account_value_usd": 2175,
   "account_value_list_usd": 3848,
   "account_value_priced_apps": 247,
   "account_value_region": "TR",
-  "updated_at": "2026-11-29T15:47:25Z"
+  "updated_at": "2026-11-29T22:33:25Z"
 }
