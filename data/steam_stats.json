@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
   "total_games": 275,
-  "total_hours": "2,228h",
+  "total_hours": "2,232h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 18891,
+      "playtime_minutes": 18948,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -118,6 +118,12 @@
       "icon_hash": "346333cb340139ad8b697005e5c79a3162c387b0"
     },
     {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "playtime_minutes": 2021,
+      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
+    },
+    {
       "appid": 1222140,
       "name": "Detroit: Become Human",
       "playtime_minutes": 1920,
@@ -134,12 +140,6 @@
       "name": "The Last of Us™ Part II Remastered",
       "playtime_minutes": 1836,
       "icon_hash": "e04b9ac7c860fb6c60d9ad26e6779f324a7bcb70"
-    },
-    {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V Enhanced",
-      "playtime_minutes": 1825,
-      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
     },
     {
       "appid": 1659420,
@@ -1664,7 +1664,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 18891,
+      "playtime_minutes": 18948,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1704,10 +1704,10 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "ONLINE",
-  "account_value_usd": 2359,
-  "account_value_list_usd": 3848,
+  "system_status": "OFFLINE",
+  "account_value_usd": 2621,
+  "account_value_list_usd": 3830,
   "account_value_priced_apps": 247,
   "account_value_region": "TR",
-  "updated_at": "2026-12-01T06:40:16Z"
+  "updated_at": "2026-12-02T04:06:46Z"
 }
