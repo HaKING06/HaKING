@@ -1102,7 +1102,8 @@
       "appid": 990080,
       "game": "Hogwarts Legacy",
       "image": "https://images.steamusercontent.com/ugc/16789608292420383950/488B9ABC4B3245F7114EACF98AC8673B898AB44F/",
-      "favorite": false
+      "favorite": false,
+      "original": "https://images.steamusercontent.com/ugc/16789608292420383950/488B9ABC4B3245F7114EACF98AC8673B898AB44F/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3587443677",
@@ -1189,7 +1190,8 @@
       "appid": 2322010,
       "game": "God of War Ragnarök",
       "image": "https://images.steamusercontent.com/ugc/15669405821644410239/B8C4E738FECA72210C2F1CC1CCF126E348312E19/",
-      "favorite": false
+      "favorite": false,
+      "original": "https://images.steamusercontent.com/ugc/15669405821644410239/B8C4E738FECA72210C2F1CC1CCF126E348312E19/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3581114650",
@@ -1276,7 +1278,8 @@
       "appid": 2322010,
       "game": "God of War Ragnarök",
       "image": "https://images.steamusercontent.com/ugc/11463625214712626908/5C5042BC0FDFE432884BA39E92DF6F80251B7121/",
-      "favorite": false
+      "favorite": false,
+      "original": "https://images.steamusercontent.com/ugc/11463625214712626908/5C5042BC0FDFE432884BA39E92DF6F80251B7121/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3577776463",
@@ -1363,7 +1366,8 @@
       "appid": 2531310,
       "game": "The Last of Us™ Part II Remastered",
       "image": "https://images.steamusercontent.com/ugc/9295914975948133632/8B633155F041E88161FEBA615DB6307E524860C7/",
-      "favorite": false
+      "favorite": false,
+      "original": "https://images.steamusercontent.com/ugc/9295914975948133632/8B633155F041E88161FEBA615DB6307E524860C7/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3565203458",
@@ -1450,7 +1454,8 @@
       "appid": 2531310,
       "game": "The Last of Us™ Part II Remastered",
       "image": "https://images.steamusercontent.com/ugc/17605127406480519393/4A95D778A0039504231A693ED015FC9ED459E7FF/",
-      "favorite": false
+      "favorite": false,
+      "original": "https://images.steamusercontent.com/ugc/17605127406480519393/4A95D778A0039504231A693ED015FC9ED459E7FF/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3559707173",
@@ -1537,7 +1542,8 @@
       "appid": 292030,
       "game": "The Witcher 3: Wild Hunt — Remastered",
       "image": "https://images.steamusercontent.com/ugc/17036147118589743603/4C23D97CA5EC7A5B6BB7F287EEC18A4A9A3FB741/",
-      "favorite": true
+      "favorite": true,
+      "original": "https://images.steamusercontent.com/ugc/17036147118589743603/4C23D97CA5EC7A5B6BB7F287EEC18A4A9A3FB741/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3546409680",
@@ -1624,7 +1630,8 @@
       "appid": 447040,
       "game": "Watch_Dogs 2",
       "image": "https://images.steamusercontent.com/ugc/16400035277610456825/2486BEC641E8B2F4CBED97B517BBA50FA5155E6E/",
-      "favorite": false
+      "favorite": false,
+      "original": "https://images.steamusercontent.com/ugc/16400035277610456825/2486BEC641E8B2F4CBED97B517BBA50FA5155E6E/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3522242235",
@@ -1711,7 +1718,8 @@
       "appid": 12210,
       "game": "Grand Theft Auto IV: The Complete Edition",
       "image": "https://images.steamusercontent.com/ugc/13477326703668601824/87DCD8224912C511956C8EBAED28509FAB6864E5/",
-      "favorite": false
+      "favorite": false,
+      "original": "https://images.steamusercontent.com/ugc/13477326703668601824/87DCD8224912C511956C8EBAED28509FAB6864E5/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&letterbox=false"
     },
     {
       "id": "3489371913",
