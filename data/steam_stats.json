@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "total_games": 275,
+  "total_games": 276,
   "total_hours": "2,236h",
   "games": [
     {
@@ -644,6 +644,12 @@
       "name": "Scam Line",
       "playtime_minutes": 1,
       "icon_hash": "564a39593df71160a8bdd734ca9bbd69f26979fe"
+    },
+    {
+      "appid": 391540,
+      "name": "Undertale",
+      "playtime_minutes": 1,
+      "icon_hash": "2ce672b89b63ec1e70d2f12862e72eb4a33e9268"
     },
     {
       "appid": 282800,
@@ -1705,9 +1711,9 @@
     }
   ],
   "system_status": "ONLINE",
-  "account_value_usd": 2846,
-  "account_value_list_usd": 3785,
-  "account_value_priced_apps": 247,
+  "account_value_usd": 2823,
+  "account_value_list_usd": 3795,
+  "account_value_priced_apps": 248,
   "account_value_region": "TR",
-  "updated_at": "2026-12-04T14:02:56Z"
+  "updated_at": "2026-12-04T22:06:16Z"
 }
