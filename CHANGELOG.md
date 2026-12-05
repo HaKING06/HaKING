@@ -1,3 +1,8 @@
+# HaKING 2.6.0 — 2026-12-05
+
+- Steam level now comes from the scheduled account sync, with the confirmed level 32 available on first render and the last known value retained during API failures.
+- Updated the home profile, mobile statistics, keyboard focus, quick links, and system light mode. Removed decorative numbering and stale account value and game placeholders.
+
 # HaKING 2.5.3 — 2026-11-15
 
 - Replaced the mismatched spinning triangle SVG sidebar logo in `index.html` and `assets/css/main.css` with the owner's crisp `assets/images/HICON.png` emblem (`.logo-emblem`) framed with a subtle amber-crimson ambient glow and smooth hover highlight, eliminating dead `.t1`/`.t2`/`.lh` logo CSS.

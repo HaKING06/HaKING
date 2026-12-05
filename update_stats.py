@@ -225,6 +225,16 @@ def get_steam_data(api_key):
         "top_games": top_games,
         "system_status": system_status,
     }
+    try:
+        level_data = steam_get("IPlayerService/GetSteamLevel/v1/", api_key, steamid=STEAM_ID)
+    except RuntimeError:
+        level_data = {}
+    level_response = level_data.get("response")
+    if isinstance(level_response, dict):
+        level = level_response.get("player_level")
+        if type(level) is int and level >= 0:
+            stats["steam_level"] = level
+
     valuation = get_library_valuation([game["appid"] for game in library_games])
     if valuation:
         stats.update(valuation)
@@ -239,6 +249,9 @@ def write_if_changed(stats):
             previous = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             previous = None
+
+    if isinstance(previous, dict) and "steam_level" in previous:
+        stats.setdefault("steam_level", previous["steam_level"])
 
     if "account_value_usd" not in stats and isinstance(previous, dict):
         for key in VALUATION_KEYS:

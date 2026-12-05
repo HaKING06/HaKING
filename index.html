@@ -9,7 +9,7 @@
     https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self'
     https://*.steamstatic.com https://media.steampowered.com https://images.steamusercontent.com data:; media-src
     'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
-    <script src="assets/js/lang-init.js?v=2.5.3-20261115"></script>
+    <script src="assets/js/lang-init.js?v=2.6.0-20261205"></script>
     <title>HaKING | Halit Güneş – Oyun Profili ve Dijital Arşiv</title>
     <meta name="description"
         content="Halit Güneş'in oyun profili, sistem özellikleri, ekran görüntüleri ve dijital bağlantıları.">
@@ -34,16 +34,16 @@
     <link id="web-fonts"
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=JetBrains+Mono:wght@400&family=Rajdhani:wght@500;700&display=swap"
         rel="stylesheet" media="print">
-    <link rel="stylesheet" href="assets/css/main.css?v=2.5.3-20261115">
+    <link rel="stylesheet" href="assets/css/main.css?v=2.6.0-20261205">
     <!-- Core Three.js and Lucide run locally; GSAP loads asynchronously with a safe fallback. -->
-    <script async src="assets/vendor/three.min.js?v=2.5.3-20261115"></script>
-    <script async data-icon-library src="assets/vendor/lucide.min.js?v=2.5.3-20261115"></script>
+    <script async src="assets/vendor/three.min.js?v=2.6.0-20261205"></script>
+    <script async data-icon-library src="assets/vendor/lucide.min.js?v=2.6.0-20261205"></script>
     <script async src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" crossorigin="anonymous"
         referrerpolicy="no-referrer"></script>
-    <script type="module" src="assets/js/main.js?v=2.5.3-20261115"></script>
-    <script type="module" src="assets/js/upgrade.js?v=2.5.3-20261115"></script>
-    <link rel="stylesheet" href="assets/css/upgrade.css?v=2.5.3-20261115">
-    <meta name="application-version" content="2.5.3">
+    <script type="module" src="assets/js/main.js?v=2.6.0-20261205"></script>
+    <script type="module" src="assets/js/upgrade.js?v=2.6.0-20261205"></script>
+    <link rel="stylesheet" href="assets/css/upgrade.css?v=2.6.0-20261205">
+    <meta name="application-version" content="2.6.0">
 </head>
 
 <body>
@@ -160,7 +160,7 @@
                     <div>
                         <h1 class="h-tit">HaKING</h1><span class="h-sub" data-k="role">UNDERWORLD OPERATOR</span>
                     </div>
-                    <div class="h-stat" id="sys-status" data-k="sys">SYSTEM ONLINE</div>
+                    <div class="h-stat" id="sys-status" data-k="sys_unknown">DURUM ALINAMADI</div>
                 </div>
                 <div class="grid">
                     <div class="home-overview">
@@ -174,57 +174,56 @@
                                     alt="Halit Güneş — HaKING">
                             </div>
                             <div class="p-info">
-                                <span class="profile-kicker" data-k="profile_kicker">PLAYER PROFILE / 001</span>
                                 <h2>Halit Güneş</h2>
                                 <p data-k="profile_desc">FULL-STACK DEV &amp; GAMER</p>
-                                <a href="https://steamcommunity.com/profiles/76561199760755154/" target="_blank"
-                                    rel="noopener noreferrer">
-                                    <div class="badge"><i data-lucide="shield" size="16" aria-hidden="true"></i>STEAM
-                                        LEVEL 31</div>
+                                <a class="badge steam-profile-link" href="https://steamcommunity.com/profiles/76561199760755154/"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <i data-lucide="shield" aria-hidden="true"></i>
+                                    <bdi>Steam Level <strong id="steam-level">32</strong></bdi>
+                                    <i data-lucide="arrow-up-right" aria-hidden="true"></i>
                                 </a>
-                                <div class="hero-actions">
-                                    <button type="button" class="hero-action hero-action-primary"
-                                        data-nav-target="armory">
-                                        <span data-k="hero_cta_games">OYUN KÜTÜPHANESİNİ KEŞFET</span><i
-                                            data-lucide="arrow-up-right" aria-hidden="true"></i>
-                                    </button>
-                                    <button type="button" class="hero-action hero-action-secondary"
-                                        data-nav-target="machine">
-                                        <span data-k="hero_cta_setup">SİSTEMİ GÖR</span><i data-lucide="cpu"
-                                            aria-hidden="true"></i>
-                                    </button>
-                                </div>
+                            </div>
+                            <div class="hero-actions">
+                                <button type="button" class="hero-action hero-action-primary"
+                                    data-nav-target="armory">
+                                    <span data-k="hero_cta_games">OYUN KÜTÜPHANESİNİ KEŞFET</span><i
+                                        data-lucide="arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                                <button type="button" class="hero-action hero-action-secondary"
+                                    data-nav-target="machine">
+                                    <span data-k="hero_cta_setup">SİSTEMİ GÖR</span><i data-lucide="cpu"
+                                        aria-hidden="true"></i>
+                                </button>
                             </div>
                         </div>
                         <div class="home-dashboard-rail">
                             <div class="home-stats">
                                 <div class="panel stat">
                                     <h3 data-k="playtime">TIME</h3>
-                                    <div class="stat-val" id="total-hours">Loading...</div>
+                                    <div class="stat-val" id="total-hours">—</div>
                                 </div>
                                 <div class="panel stat">
                                     <h3 data-k="value">VALUE</h3>
-                                    <div class="stat-val" id="account-value">$3,262</div>
+                                    <div class="stat-val" id="account-value">—</div>
                                 </div>
                                 <div class="panel stat">
                                     <h3 data-k="games">GAMES</h3>
-                                    <div class="stat-val" id="total-games">Loading...</div>
+                                    <div class="stat-val" id="total-games">—</div>
                                 </div>
                             </div>
                             <article class="home-top-game panel" aria-labelledby="featured-game-title">
                                 <div class="home-top-cover" id="featured-game-cover" aria-hidden="true"></div>
                                 <div class="home-top-game-copy">
                                     <span class="home-kicker" data-k="featured_game_kicker">MOST PLAYED ON STEAM</span>
-                                    <h2 id="featured-game-title">EA SPORTS FC 25</h2>
-                                    <p><strong id="featured-game-hours">226.3h</strong><span
+                                    <h2 id="featured-game-title">—</h2>
+                                    <p><strong id="featured-game-hours">—</strong><span
                                             data-k="featured_game_hours_label">total playtime</span></p>
                                     <button type="button" class="hero-action hero-action-secondary"
                                         data-nav-target="armory">
-                                        <span data-k="featured_game_cta">VIEW TOP SIX</span><i
+                                        <span data-k="featured_game_cta">OPEN GAME LIBRARY</span><i
                                             data-lucide="arrow-up-right" aria-hidden="true"></i>
                                     </button>
                                 </div>
-                                <span class="home-top-rank" aria-hidden="true">№ 01</span>
                             </article>
                         </div>
                     </div>
@@ -235,11 +234,9 @@
                                 <span class="home-kicker" data-k="quick_access">HIZLI ERİŞİM</span>
                                 <h2 data-k="quick_access_note">Üssü keşfet</h2>
                             </div>
-                            <span class="home-index"><b>03</b></span>
                         </div>
                         <div class="home-route-grid">
                             <button type="button" class="home-route" data-nav-target="armory">
-                                <span class="route-number">01 / 03</span>
                                 <span class="route-icon"><i data-lucide="swords" aria-hidden="true"></i></span>
                                 <span class="route-title" data-k="nav_armory">CEPHANELİK</span>
                                 <span class="route-description" data-k="quick_armory_desc">Steam oyun koleksiyonunu
@@ -247,7 +244,6 @@
                                 <i class="route-arrow" data-lucide="arrow-up-right" aria-hidden="true"></i>
                             </button>
                             <button type="button" class="home-route" data-nav-target="machine">
-                                <span class="route-number">02 / 03</span>
                                 <span class="route-icon"><i data-lucide="cpu" aria-hidden="true"></i></span>
                                 <span class="route-title" data-k="nav_machine">MAKİNE</span>
                                 <span class="route-description" data-k="quick_machine_desc">Sistemin donanım
@@ -255,7 +251,6 @@
                                 <i class="route-arrow" data-lucide="arrow-up-right" aria-hidden="true"></i>
                             </button>
                             <button type="button" class="home-route" data-nav-target="museum">
-                                <span class="route-number">03 / 03</span>
                                 <span class="route-icon"><i data-lucide="aperture" aria-hidden="true"></i></span>
                                 <span class="route-title" data-k="nav_museum">MÜZE</span>
                                 <span class="route-description" data-k="quick_museum_desc">Oyunlardan kaydedilmiş

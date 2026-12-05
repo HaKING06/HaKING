@@ -78,6 +78,7 @@ class UpdateStatsTests(unittest.TestCase):
                 "games": [],
                 "top_games": [],
                 "system_status": "ONLINE",
+                "steam_level": 32,
                 "account_value_usd": 3262,
                 "account_value_list_usd": 3532,
                 "account_value_priced_apps": 242,
@@ -100,10 +101,27 @@ class UpdateStatsTests(unittest.TestCase):
 
             self.assertTrue(changed)
             saved = json.loads(output_path.read_text(encoding="utf-8"))
+            self.assertEqual(saved["steam_level"], 32)
             self.assertEqual(saved["account_value_usd"], 3262)
             self.assertEqual(saved["account_value_list_usd"], 3532)
             self.assertEqual(saved["account_value_priced_apps"], 242)
             self.assertEqual(saved["account_value_region"], "TR")
+
+    def test_get_steam_data_reads_level_and_handles_unavailable_level(self):
+        games = {"response": {"games": [{"appid": 730, "playtime_forever": 60}]}}
+        for result in ({"response": {"player_level": 33}}, RuntimeError("unavailable")):
+            with (
+                self.subTest(result=result),
+                patch.object(update_stats, "steam_get", side_effect=[games, {}, result]) as steam_get,
+                patch.object(update_stats, "get_store_cover_url"),
+                patch.object(update_stats, "get_library_valuation", return_value=None),
+            ):
+                stats = update_stats.get_steam_data("test-key")
+                self.assertEqual(stats["total_games"], 1)
+                self.assertEqual(stats.get("steam_level"), 33 if isinstance(result, dict) else None)
+                steam_get.assert_called_with(
+                    "IPlayerService/GetSteamLevel/v1/", "test-key", steamid=update_stats.STEAM_ID
+                )
 
 
 if __name__ == "__main__":

@@ -4079,7 +4079,7 @@ body.hover #cursor {
         #sanctum .home-overview::before {
             position: absolute;
             z-index: -1;
-            inset: -10% -5% -8% 35%;
+            inset: 0;
             background:
                 radial-gradient(ellipse at 55% 42%, rgba(201, 130, 61, 0.13), transparent 52%),
                 linear-gradient(110deg, transparent 24%, rgba(243, 189, 99, 0.025), transparent 70%);
@@ -4763,3 +4763,178 @@ body.hover #cursor {
                 font-size: 0.52rem;
             }
         }
+/* Home */
+#sanctum .profile {
+    grid-template-rows: auto auto;
+    align-content: center;
+    gap: clamp(14px, 2vw, 28px);
+}
+
+#sanctum .avi-w {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+}
+
+#sanctum .hero-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    margin: 0;
+}
+
+#sanctum .hero-actions .hero-action {
+    width: auto;
+    text-align: start;
+}
+
+#sanctum .hero-action {
+    min-height: 44px;
+    font-size: 0.72rem;
+    line-height: 1.35;
+}
+
+#sanctum .steam-profile-link {
+    min-height: 44px;
+    max-width: 100%;
+    padding: 6px 10px;
+    gap: 7px;
+    font-size: 0.66rem;
+    letter-spacing: 0;
+}
+
+#sanctum .steam-profile-link strong {
+    color: inherit;
+    font-size: 0.94rem;
+    font-variant-numeric: tabular-nums;
+}
+
+#sanctum .steam-profile-link svg {
+    width: 15px;
+    height: 15px;
+    flex: none;
+}
+
+#sanctum .steam-profile-link:hover {
+    border-color: currentColor;
+}
+
+#sanctum :is(a, button):focus-visible,
+:is(.nav-btn, #language-trigger):focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+#sanctum .route-arrow {
+    right: auto;
+    inset-inline-end: 16px;
+}
+
+#sanctum .home-route {
+    min-height: 144px;
+}
+
+#sanctum .h-stat {
+    gap: 7px;
+    max-width: min(45%, 18rem);
+    text-align: start;
+}
+
+#sanctum .h-stat::before {
+    flex: 0 0 7px;
+}
+
+#sanctum .h-stat:not([data-online="true"]) {
+    color: #aaa6a0;
+    border-color: rgba(160, 160, 160, 0.3);
+    background: #18181a;
+    text-shadow: none;
+    animation: none;
+}
+
+#sanctum .h-stat:not([data-online="true"])::before {
+    background: currentColor;
+    box-shadow: none;
+}
+
+@media (max-width: 768px) {
+    #sanctum .p-info {
+        text-align: start;
+    }
+
+    #sanctum .p-info p {
+        margin-block: 5px 8px;
+    }
+
+    #sanctum .home-stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    #sanctum .home-stats .stat:nth-child(n) {
+        grid-column: auto;
+        min-height: 74px;
+        padding: 10px;
+    }
+
+    #sanctum .home-stats .stat h3 {
+        letter-spacing: 0.06em;
+        overflow-wrap: anywhere;
+    }
+
+    #sanctum .home-stats .stat-val {
+        font-size: clamp(1rem, 4.2vw, 1.55rem);
+    }
+}
+
+@media (max-width: 480px) {
+    #sanctum .hero-actions .hero-action-primary {
+        flex: 1 1 100%;
+    }
+
+    #sanctum .hero-actions .hero-action-secondary {
+        flex: 1 1 auto;
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    #sanctum {
+        background: #f4f0e9;
+        color: #221b16;
+        scrollbar-color: #937555 #f4f0e9;
+    }
+
+    #sanctum :is(.profile, .home-stats .stat, .home-route) {
+        border-color: #ded2c1;
+        background: #fffaf3;
+        box-shadow: 0 8px 24px rgba(61, 42, 21, 0.08);
+    }
+
+    #sanctum .profile::after {
+        content: none;
+    }
+
+    #sanctum :is(.h-tit, .h-sub, .p-info h2, .p-info p, .stat h3, .stat-val, .home-explorer-head h2, .home-explorer .home-kicker, .route-title, .route-description, .route-arrow) {
+        color: #38291f;
+    }
+
+    #sanctum :is(.steam-profile-link, .hero-actions .hero-action-secondary, .route-icon) {
+        color: #704718;
+        border-color: #d8b88c;
+        background: #fff3df;
+    }
+
+    #sanctum .hero-action-primary {
+        color: #fff8f2;
+        background: #913b2b;
+        border-color: #913b2b;
+    }
+
+    #sanctum .home-route:hover {
+        border-color: #997040;
+        background: #fff3df;
+    }
+
+    #sanctum :is(a, button):focus-visible {
+        outline-color: #8b4b1c;
+    }
+}

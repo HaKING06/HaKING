@@ -1,4 +1,4 @@
-import { LANG_DATA } from './translations.js?v=2.5.3-20261115';
+import { LANG_DATA } from './translations.js?v=2.6.0-20261205';
 
 let activeLang = LANG_DATA[document.documentElement.dataset.initialLang] ? document.documentElement.dataset.initialLang : 'en';
 let steamStats = null;
@@ -234,6 +234,11 @@ function updateLibrarySummary(data) {
     const gameText = formatLocalizedNumber(data.total_games);
     const longplayText = formatLocalizedNumber(longplayCount);
 
+    const level = document.getElementById('steam-level');
+    if (level && Number.isSafeInteger(data.steam_level) && data.steam_level >= 0) {
+        level.textContent = formatLocalizedNumber(data.steam_level);
+    }
+
     const homeHours = document.getElementById('total-hours');
     const homeValue = document.getElementById('account-value');
     const homeGames = document.getElementById('total-games');
@@ -417,7 +422,7 @@ function applySteamStats(data) {
     if (sysEl) {
         const isOnline = data.system_status === 'ONLINE';
         sysEl.setAttribute('data-k', statusKey);
-        sysEl.style.color = isOnline ? '' : 'var(--muted)';
+        sysEl.dataset.online = String(isOnline);
         sysEl.style.textShadow = isOnline ? '' : 'none';
         sysEl.style.animation = isOnline ? '' : 'none';
     }
@@ -861,14 +866,9 @@ async function runBootLoader() {
         })().catch(error => {
             console.warn('Steam stats unavailable; using safe defaults:', error);
             if (!statsLoaded) {
-                ['total-hours', 'total-games'].forEach(id => {
-                    const value = document.getElementById(id);
-                    if (value?.textContent === 'Loading...') value.textContent = '—';
-                });
                 const status = document.getElementById('sys-status');
                 if (status) {
                     status.setAttribute('data-k', 'sys_unknown');
-                    status.style.color = 'var(--muted)';
                     status.style.textShadow = 'none';
                     status.style.animation = 'none';
                     setLang(activeLang);
