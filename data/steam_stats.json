@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 278,
-  "total_hours": "2,242h",
+  "total_hours": "2,249h",
   "games": [
     {
       "appid": 730,
@@ -106,16 +106,16 @@
       "icon_hash": "6c1d20c62c4613263548323052c62cece488876b"
     },
     {
+      "appid": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "playtime_minutes": 2696,
+      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
+    },
+    {
       "appid": 356190,
       "name": "Middle-earth™: Shadow of War™",
       "playtime_minutes": 2396,
       "icon_hash": "316c479e5d51d21e15eb8f82338fce82c42c4115"
-    },
-    {
-      "appid": 3240220,
-      "name": "Grand Theft Auto V Enhanced",
-      "playtime_minutes": 2264,
-      "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
     },
     {
       "appid": 1817070,
@@ -1722,11 +1722,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "ONLINE",
+  "system_status": "OFFLINE",
   "steam_level": 32,
-  "account_value_usd": 3166,
+  "account_value_usd": 3158,
   "account_value_list_usd": 3797,
   "account_value_priced_apps": 250,
   "account_value_region": "TR",
-  "updated_at": "2026-12-08T11:42:53Z"
+  "updated_at": "2026-12-08T23:17:32Z"
 }
