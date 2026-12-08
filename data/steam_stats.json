@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
   "total_games": 278,
-  "total_hours": "2,241h",
+  "total_hours": "2,242h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19255,
+      "playtime_minutes": 19301,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1682,7 +1682,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19255,
+      "playtime_minutes": 19301,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1722,11 +1722,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "OFFLINE",
+  "system_status": "ONLINE",
   "steam_level": 32,
   "account_value_usd": 3166,
   "account_value_list_usd": 3797,
   "account_value_priced_apps": 250,
   "account_value_region": "TR",
-  "updated_at": "2026-12-08T00:41:21Z"
+  "updated_at": "2026-12-08T11:42:53Z"
 }
