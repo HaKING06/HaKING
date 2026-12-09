@@ -1722,11 +1722,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "OFFLINE",
+  "system_status": "ONLINE",
   "steam_level": 32,
   "account_value_usd": 3158,
   "account_value_list_usd": 3797,
   "account_value_priced_apps": 250,
   "account_value_region": "TR",
-  "updated_at": "2026-12-08T23:17:32Z"
+  "updated_at": "2026-12-09T07:49:33Z"
 }
