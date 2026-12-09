@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
-  "total_games": 278,
-  "total_hours": "2,249h",
+  "total_games": 279,
+  "total_hours": "2,252h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19301,
+      "playtime_minutes": 19439,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -806,6 +806,12 @@
       "name": "Bunny Guys!",
       "playtime_minutes": 0,
       "icon_hash": "ccdf521a210177005f1af13603930b15df7ab1fe"
+    },
+    {
+      "appid": 204450,
+      "name": "Call of Juarez Gunslinger",
+      "playtime_minutes": 0,
+      "icon_hash": "b9a00d132852719cd6e6c2be3f3d0fdf669ed7ce"
     },
     {
       "appid": 645630,
@@ -1682,7 +1688,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19301,
+      "playtime_minutes": 19439,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1722,11 +1728,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "ONLINE",
+  "system_status": "OFFLINE",
   "steam_level": 32,
-  "account_value_usd": 3158,
-  "account_value_list_usd": 3797,
-  "account_value_priced_apps": 250,
+  "account_value_usd": 3130,
+  "account_value_list_usd": 3807,
+  "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-09T07:49:33Z"
+  "updated_at": "2026-12-09T23:11:37Z"
 }
