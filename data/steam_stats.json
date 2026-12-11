@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,252h",
+  "total_hours": "2,253h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19442,
+      "playtime_minutes": 19451,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -22,12 +22,12 @@
       "name": "Mount & Blade II: Bannerlord",
       "playtime_minutes": 10816,
       "icon_hash": "896d5f4214e4e185a20af51b46d9dea2e6f4aaad",
-      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300"
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968"
     },
     {
       "appid": 3405690,
       "name": "EA SPORTS FC™ 26",
-      "playtime_minutes": 6071,
+      "playtime_minutes": 6155,
       "icon_hash": "8bc71e018a346f575c4b1bc6ed42a06c15e8e454",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159"
     },
@@ -36,7 +36,7 @@
       "name": "The Witcher 3: Wild Hunt — Remastered",
       "playtime_minutes": 5486,
       "icon_hash": "7b52d11edee478d652ef4e7103e00644bed2c74c",
-      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1793900434"
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586"
     },
     {
       "appid": 812140,
@@ -1688,7 +1688,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19442,
+      "playtime_minutes": 19451,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1704,12 +1704,12 @@
       "name": "Mount & Blade II: Bannerlord",
       "playtime_minutes": 10816,
       "icon_hash": "896d5f4214e4e185a20af51b46d9dea2e6f4aaad",
-      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300"
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1797001968"
     },
     {
       "appid": 3405690,
       "name": "EA SPORTS FC™ 26",
-      "playtime_minutes": 6071,
+      "playtime_minutes": 6155,
       "icon_hash": "8bc71e018a346f575c4b1bc6ed42a06c15e8e454",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159"
     },
@@ -1718,7 +1718,7 @@
       "name": "The Witcher 3: Wild Hunt — Remastered",
       "playtime_minutes": 5486,
       "icon_hash": "7b52d11edee478d652ef4e7103e00644bed2c74c",
-      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1793900434"
+      "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1797005586"
     },
     {
       "appid": 812140,
@@ -1730,9 +1730,9 @@
   ],
   "system_status": "OFFLINE",
   "steam_level": 32,
-  "account_value_usd": 3046,
+  "account_value_usd": 3061,
   "account_value_list_usd": 3807,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-11T04:37:53Z"
+  "updated_at": "2026-12-11T21:45:38Z"
 }
