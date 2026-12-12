@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,253h",
+  "total_hours": "2,256h",
   "games": [
     {
       "appid": 730,
@@ -108,7 +108,7 @@
     {
       "appid": 3240220,
       "name": "Grand Theft Auto V Enhanced",
-      "playtime_minutes": 2696,
+      "playtime_minutes": 2876,
       "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
     },
     {
@@ -1728,11 +1728,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "OFFLINE",
+  "system_status": "ONLINE",
   "steam_level": 32,
   "account_value_usd": 3061,
   "account_value_list_usd": 3807,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-11T21:45:38Z"
+  "updated_at": "2026-12-12T11:44:20Z"
 }
