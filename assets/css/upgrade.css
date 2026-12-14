@@ -1150,11 +1150,33 @@ body {
       }
 
       .roulette-filter input {
-        accent-color: #f3bd63;
-        width: 14px;
-        height: 14px;
+        appearance: none;
+        -webkit-appearance: none;
+        width: 15px;
+        height: 15px;
         margin: 0;
-        cursor: pointer
+        flex: none;
+        border-radius: 4px;
+        border: 1px solid rgba(243, 189, 99, 0.45);
+        background: #0c0c10;
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+        transition: background .15s ease, border-color .15s ease;
+      }
+
+      .roulette-filter input:checked {
+        background: #f3bd63;
+        border-color: #f3bd63;
+      }
+
+      .roulette-filter input:checked::after {
+        content: "";
+        width: 4px;
+        height: 8px;
+        border: solid #111;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg) translateY(-1px);
       }
 
       .armory-pick {
@@ -1717,7 +1739,7 @@ body {
 
           @media(max-width:480px) {
             .library-overview-stats {
-              grid-template-columns: 1fr 1fr
+              grid-template-columns: repeat(2, minmax(0, 1fr))
             }
 
             .partner-actions {

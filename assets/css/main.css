@@ -15,9 +15,11 @@
 }
 
 .modal-close-btn {
+    position: relative;
+    z-index: 2;
     color: var(--text);
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 50%;
@@ -49,6 +51,7 @@
 
 /* === CORE === */
 :root {
+    color-scheme: dark;
     --bg: #020101;
     --panel: rgba(5, 2, 2, 0.95);
     --red: #ff0000;
@@ -222,15 +225,15 @@ body.hover #cursor {
     opacity: 0.5;
 }
 
-.seal-text {
-    position: absolute;
+.seal-emblem {
+    position: relative;
     z-index: 10;
-    font-family: var(--f-head);
-    font-weight: 900;
-    font-size: 60px;
-    color: var(--red);
-    text-shadow: 0 0 30px var(--red);
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 18px rgba(243, 189, 99, 0.36));
     animation: pulse 1s infinite alternate;
+    pointer-events: none;
 }
 
 .load-txt {
@@ -1337,8 +1340,9 @@ body.hover #cursor {
 
 /* Component styles kept separate from page content */
 .modal-close-btn svg {
-    width: 14px;
-    height: 14px;
+    width: 15px;
+    height: 15px;
+    pointer-events: none;
 }
 
 .modal-tabs {
@@ -2357,7 +2361,8 @@ body.hover #cursor {
         .avi-img {
             clip-path: none;
             border-radius: 21px;
-            filter: saturate(0.88) contrast(1.05);
+            object-position: center;
+            filter: saturate(1.02) contrast(1.03);
         }
 
         .frame-corner {
@@ -4106,13 +4111,15 @@ body.hover #cursor {
         }
 
         #sanctum .avi-img {
-            filter: contrast(1.06) saturate(0.92);
+            object-fit: cover;
+            object-position: center;
+            filter: contrast(1.03) saturate(1.02);
             transition: transform 800ms cubic-bezier(0.2, 0.7, 0.1, 1), filter 450ms ease;
         }
 
         #sanctum .profile:hover .avi-img {
             transform: scale(1.035);
-            filter: contrast(1.08) saturate(1.08);
+            filter: contrast(1.06) saturate(1.08);
         }
 
         #sanctum .p-info h2 {
@@ -4566,10 +4573,10 @@ body.hover #cursor {
 
         #armory .library-overview {
             display: grid;
-            grid-template-columns: minmax(0, 1fr) auto;
+            grid-template-columns: minmax(0, 1.15fr) auto;
             align-items: center;
             justify-content: space-between;
-            gap: clamp(24px, 5vw, 80px);
+            gap: clamp(20px, 3vw, 48px);
             min-height: 196px;
             padding: clamp(26px, 3.4vw, 54px);
             background:
@@ -4584,7 +4591,7 @@ body.hover #cursor {
 
         #armory .library-overview-copy h2 {
             margin: 9px 0 8px;
-            font-size: clamp(1.8rem, 3vw, 3rem);
+            font-size: clamp(1.7rem, 2.7vw, 2.8rem);
             line-height: 1.08;
             text-wrap: balance;
         }
@@ -4623,15 +4630,15 @@ body.hover #cursor {
         #armory .library-overview-stats {
             display: flex;
             flex: none;
-            gap: clamp(18px, 3vw, 46px);
+            gap: clamp(14px, 1.9vw, 32px);
         }
 
         #armory .library-overview-stat {
-            min-width: clamp(102px, 9vw, 152px);
+            min-width: clamp(84px, 7.6vw, 128px);
         }
 
         #armory .library-overview-stat+.library-overview-stat {
-            padding-inline-start: clamp(18px, 2.6vw, 40px);
+            padding-inline-start: clamp(14px, 1.8vw, 28px);
         }
 
         @media (min-width: 769px) and (max-width: 1279px) {
@@ -4704,21 +4711,34 @@ body.hover #cursor {
             }
 
             #armory .library-overview-stats {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
                 width: 100%;
-                justify-content: space-between;
-                gap: 12px;
+                gap: 10px;
             }
 
             #armory .library-overview-stat {
                 min-width: 0;
+                padding: 11px 12px;
+                border: 1px solid rgba(255, 255, 255, 0.09);
+                border-radius: 12px;
+                background: rgba(255, 255, 255, 0.025);
             }
 
             #armory .library-overview-stat+.library-overview-stat {
-                padding-inline-start: 18px;
+                padding-left: 12px;
+                padding-inline-start: 12px;
+                border-left: 1px solid rgba(255, 255, 255, 0.09);
             }
 
             #armory .library-overview-stat span {
                 white-space: normal;
+            }
+
+            #armory .library-overview-stat strong {
+                font-size: clamp(1.08rem, 4.4vw, 1.45rem);
+                white-space: normal;
+                overflow-wrap: anywhere;
             }
         }
 

@@ -1,3 +1,10 @@
+# HaKING 2.6.1 — 2026-12-14
+
+- Replaced all retired `assets/images/HaKING2.png` avatar references with the new `assets/images/HaKING.png` portrait in `index.html`, `assets/js/main.js` (including preloader + `HICON.png` error fallback), `README.md`, `THIRD_PARTY_NOTICES.md`, and regression tests; also updated the boot loader emblem (`#loader`) to `HICON.png`.
+- Fixed `#armory` 390px mobile summary grid collision where `#armory .library-overview-stats` (`display: flex`) overrode the 2×2 mobile grid layout, styled `#spin-unplayed-toggle` natively for dark themes instead of bright white system chrome, and tuned desktop overview balance.
+- Upgraded localized posters (`scripts/build_posters.py`, `posters/posters.css`, `posters/*`, `assets/posters/*.webp`, and refreshed `docs/*.png` screenshots): integrated the `HaKING.png` portrait badge and `HICON.png` emblem, synced fresh `2.6.1` site captures, and eliminated mobile (`<=540px`) heading/image overlap.
+- Hardened `#modal-close` click handling with delegated container matching and SVG `pointer-events: none` alongside `2.6.1` cache-busted asset entrypoints.
+
 # HaKING 2.6.0 — 2026-12-05
 
 - Steam level now comes from the scheduled account sync, with the confirmed level 32 available on first render and the last known value retained during API failures.

@@ -1,4 +1,4 @@
-import { LANG_DATA } from './translations.js?v=2.6.0-20261205';
+import { LANG_DATA } from './translations.js?v=2.6.1-20261214';
 
 let activeLang = LANG_DATA[document.documentElement.dataset.initialLang] ? document.documentElement.dataset.initialLang : 'en';
 let steamStats = null;
@@ -82,7 +82,7 @@ window.addEventListener('DOMContentLoaded', () => {
     });
     const profileAvatar = document.getElementById('profile-avatar');
     profileAvatar?.addEventListener('error', () => {
-        profileAvatar.src = 'assets/images/HaKING2.png';
+        profileAvatar.src = 'assets/images/HICON.png';
     }, { once: true });
 
     setLang(activeLang); // Browser preference, timezone fallback, or saved choice
@@ -735,7 +735,8 @@ function initSponsorModal() {
     document.getElementById('modal-snooze')?.addEventListener('click', () => closeSponsorModal(true));
     document.getElementById('modal-copy-code')?.addEventListener('click', event => copyPartnerCode(event.currentTarget));
     modal.addEventListener('click', event => {
-        if (event.target === modal) closeSponsorModal(true);
+        const target = event.target instanceof Element ? event.target : null;
+        if (event.target === modal || target?.closest('#modal-close')) closeSponsorModal(true);
     });
     document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && !modal.hidden) closeSponsorModal(true);
@@ -883,7 +884,7 @@ async function runBootLoader() {
         updateProgress(90, logs.cache);
         await Promise.race([new Promise((resolve) => {
             const img = new Image();
-            img.src = "assets/images/HaKING2.png";
+            img.src = "assets/images/HaKING.png";
             img.onload = () => resolve();
             img.onerror = () => resolve();
         }), new Promise(resolve => setTimeout(resolve, 1500))]);
@@ -915,7 +916,7 @@ async function runBootLoader() {
             const status = document.getElementById('sys-status');
             if (status) {
                 status.setAttribute('data-k', 'sys_unknown');
-                status.style.color = 'var(--muted)';
+                status.dataset.online = 'false';
                 status.style.textShadow = 'none';
                 status.style.animation = 'none';
                 setLang(activeLang);
