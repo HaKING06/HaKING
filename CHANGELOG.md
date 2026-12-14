@@ -1,3 +1,8 @@
+# HaKING 2.6.2 — 2026-12-14
+
+- Polished the `MAKİNE` poster layout (`posters/posters.css`) so the `HaKING` heading clears the rotated tablet capture cleanly at `768px` as well as `390px`.
+- Stabilized Partner Modal `#modal-close` hit-testing (`assets/css/upgrade.css`) by keeping open animation non-shifting and enlarging the close button target (`40×40px`).
+
 # HaKING 2.6.1 — 2026-12-14
 
 - Replaced all retired `assets/images/HaKING2.png` avatar references with the new `assets/images/HaKING.png` portrait in `index.html`, `assets/js/main.js` (including preloader + `HICON.png` error fallback), `README.md`, `THIRD_PARTY_NOTICES.md`, and regression tests; also updated the boot loader emblem (`#loader`) to `HICON.png`.

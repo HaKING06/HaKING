@@ -1,4 +1,4 @@
-import { LANG_DATA } from './translations.js?v=2.6.1-20261214';
+import { LANG_DATA } from './translations.js?v=2.6.2-20261214';
 
 let activeLang = LANG_DATA[document.documentElement.dataset.initialLang] ? document.documentElement.dataset.initialLang : 'en';
 let steamStats = null;

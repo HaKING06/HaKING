@@ -5,9 +5,9 @@
  */
 
 const VENDOR_ADDONS = [
-  'assets/vendor/GLTFLoader.js?v=2.6.1-20261214',
-  'assets/vendor/Reflector.js?v=2.6.1-20261214',
-  'assets/vendor/RoomEnvironment.js?v=2.6.1-20261214'
+  'assets/vendor/GLTFLoader.js?v=2.6.2-20261214',
+  'assets/vendor/Reflector.js?v=2.6.2-20261214',
+  'assets/vendor/RoomEnvironment.js?v=2.6.2-20261214'
 ];
 
 const WING_SIZE = 15;

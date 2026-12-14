@@ -1,6 +1,6 @@
-import { LANG_DATA, LANG_OPTIONS } from './translations.js?v=2.6.1-20261214';
-import { initVictus } from './victus.js?v=2.6.1-20261214';
-import { openMuseum3D } from './museum3d.js?v=2.6.1-20261214';
+import { LANG_DATA, LANG_OPTIONS } from './translations.js?v=2.6.2-20261214';
+import { initVictus } from './victus.js?v=2.6.2-20261214';
+import { openMuseum3D } from './museum3d.js?v=2.6.2-20261214';
 
 const copy = {
   tr: ['Favoriler', 'Tüm arşiv', 'Tüm oyunlar', 'Oyun ara', 'Daha fazla göster', 'Önceki', 'Sonraki', 'Kapat', 'Steam’de aç', 'Görsel bulunamadı', 'Afişler', 'Görünümü sıfırla', 'Sürükleyerek döndür · Kaydırarak yakınlaştır', 'Tema'],
