@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,276h",
+  "total_hours": "2,277h",
   "games": [
     {
       "appid": 730,
@@ -214,6 +214,12 @@
       "icon_hash": "fac57db36817793f8b53b220dfe76c692f502a8f"
     },
     {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "playtime_minutes": 556,
+      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
+    },
+    {
       "appid": 1850570,
       "name": "DEATH STRANDING DIRECTOR'S CUT",
       "playtime_minutes": 509,
@@ -242,12 +248,6 @@
       "name": "Dying Light",
       "playtime_minutes": 464,
       "icon_hash": "d575b4ba3480fe20aaeda8e8f498c3e47033069d"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "playtime_minutes": 458,
-      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
       "appid": 252490,
@@ -1730,9 +1730,9 @@
   ],
   "system_status": "OFFLINE",
   "steam_level": 32,
-  "account_value_usd": 3165,
+  "account_value_usd": 3225,
   "account_value_list_usd": 3807,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-16T02:32:21Z"
+  "updated_at": "2026-12-16T22:16:26Z"
 }
