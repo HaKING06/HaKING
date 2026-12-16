@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,270h",
+  "total_hours": "2,276h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19523,
+      "playtime_minutes": 19585,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -66,7 +66,7 @@
     {
       "appid": 3240220,
       "name": "Grand Theft Auto V Enhanced",
-      "playtime_minutes": 3601,
+      "playtime_minutes": 3883,
       "icon_hash": "8355a7bbdb704f727bfba80ec56bc7228991338e"
     },
     {
@@ -568,6 +568,12 @@
       "icon_hash": "3a6847f6ac5879e48531db52261771d5e22904ac"
     },
     {
+      "appid": 1546990,
+      "name": "Grand Theft Auto: Vice City - The Definitive Edition",
+      "playtime_minutes": 10,
+      "icon_hash": "cdbe042499edb7c1ca10ae17077a01ef2d4ea116"
+    },
+    {
       "appid": 787480,
       "name": "Phoenix Wright: Ace Attorney Trilogy",
       "playtime_minutes": 10,
@@ -602,6 +608,12 @@
       "name": "Only Climb: Better Together",
       "playtime_minutes": 5,
       "icon_hash": "565812edf8b22ecb301b77df5d2e168727ab3cf6"
+    },
+    {
+      "appid": 1174180,
+      "name": "Red Dead Redemption 2",
+      "playtime_minutes": 5,
+      "icon_hash": "5106abd9c1187a97f23295a0ba9470c94804ec6c"
     },
     {
       "appid": 418370,
@@ -1066,12 +1078,6 @@
       "icon_hash": "44e14013432397d8c710ffcafcb77c259f3b4f27"
     },
     {
-      "appid": 1546990,
-      "name": "Grand Theft Auto: Vice City - The Definitive Edition",
-      "playtime_minutes": 0,
-      "icon_hash": "cdbe042499edb7c1ca10ae17077a01ef2d4ea116"
-    },
-    {
       "appid": 599140,
       "name": "Graveyard Keeper",
       "playtime_minutes": 0,
@@ -1402,12 +1408,6 @@
       "icon_hash": "80b5e8ac3ead11b6aac0817f84ff008eade83df6"
     },
     {
-      "appid": 1174180,
-      "name": "Red Dead Redemption 2",
-      "playtime_minutes": 0,
-      "icon_hash": "5106abd9c1187a97f23295a0ba9470c94804ec6c"
-    },
-    {
       "appid": 1799930,
       "name": "Redout 2",
       "playtime_minutes": 0,
@@ -1688,7 +1688,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19523,
+      "playtime_minutes": 19585,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1730,9 +1730,9 @@
   ],
   "system_status": "OFFLINE",
   "steam_level": 32,
-  "account_value_usd": 3151,
+  "account_value_usd": 3165,
   "account_value_list_usd": 3807,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-15T06:18:26Z"
+  "updated_at": "2026-12-16T02:32:21Z"
 }
