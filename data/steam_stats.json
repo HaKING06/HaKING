@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,281h",
+  "total_hours": "2,282h",
   "games": [
     {
       "appid": 730,
@@ -27,7 +27,7 @@
     {
       "appid": 3405690,
       "name": "EA SPORTS FC™ 26",
-      "playtime_minutes": 6185,
+      "playtime_minutes": 6209,
       "icon_hash": "8bc71e018a346f575c4b1bc6ed42a06c15e8e454",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159"
     },
@@ -1709,7 +1709,7 @@
     {
       "appid": 3405690,
       "name": "EA SPORTS FC™ 26",
-      "playtime_minutes": 6185,
+      "playtime_minutes": 6209,
       "icon_hash": "8bc71e018a346f575c4b1bc6ed42a06c15e8e454",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159"
     },
@@ -1734,5 +1734,5 @@
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-18T16:42:15Z"
+  "updated_at": "2026-12-18T20:58:30Z"
 }
