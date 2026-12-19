@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,282h",
+  "total_hours": "2,283h",
   "games": [
     {
       "appid": 730,
@@ -208,16 +208,16 @@
       "icon_hash": "325c78f6940b57a43b65468d2dc10e22601b0ec5"
     },
     {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "playtime_minutes": 616,
+      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
+    },
+    {
       "appid": 1817190,
       "name": "Marvel's Spider-Man: Miles Morales",
       "playtime_minutes": 612,
       "icon_hash": "fac57db36817793f8b53b220dfe76c692f502a8f"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "playtime_minutes": 556,
-      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
       "appid": 1850570,
@@ -1728,11 +1728,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "ONLINE",
+  "system_status": "OFFLINE",
   "steam_level": 32,
   "account_value_usd": 1037,
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-18T20:58:30Z"
+  "updated_at": "2026-12-19T00:17:35Z"
 }
