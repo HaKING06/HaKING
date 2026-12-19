@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,284h",
+  "total_hours": "2,286h",
   "games": [
     {
       "appid": 730,
@@ -190,16 +190,16 @@
       "icon_hash": "293a05477b85149969a15de321eb0ed066187f51"
     },
     {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "playtime_minutes": 781,
+      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
+    },
+    {
       "appid": 1163550,
       "name": "Captain Tsubasa - Rise of New Champions",
       "playtime_minutes": 726,
       "icon_hash": "13958db39ef103148d25d9cb01fe639f681e1f92"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "playtime_minutes": 687,
-      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
       "appid": 2923300,
@@ -1734,5 +1734,5 @@
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-19T11:40:32Z"
+  "updated_at": "2026-12-19T16:43:29Z"
 }
