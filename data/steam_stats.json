@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,283h",
+  "total_hours": "2,284h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19764,
+      "playtime_minutes": 19765,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -196,6 +196,12 @@
       "icon_hash": "13958db39ef103148d25d9cb01fe639f681e1f92"
     },
     {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "playtime_minutes": 687,
+      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
+    },
+    {
       "appid": 2923300,
       "name": "Banana",
       "playtime_minutes": 658,
@@ -206,12 +212,6 @@
       "name": "Battlefield™ 1",
       "playtime_minutes": 648,
       "icon_hash": "325c78f6940b57a43b65468d2dc10e22601b0ec5"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "playtime_minutes": 616,
-      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
       "appid": 1817190,
@@ -514,6 +514,12 @@
       "icon_hash": "646b618afcddf400428cb3e77034be3eb1bbbf80"
     },
     {
+      "appid": 391540,
+      "name": "Undertale",
+      "playtime_minutes": 34,
+      "icon_hash": "2ce672b89b63ec1e70d2f12862e72eb4a33e9268"
+    },
+    {
       "appid": 2440510,
       "name": "Forza Motorsport",
       "playtime_minutes": 33,
@@ -536,12 +542,6 @@
       "name": "Far Cry 4",
       "playtime_minutes": 21,
       "icon_hash": "be1366a047a515ed2275aa500a36a50de587b7a7"
-    },
-    {
-      "appid": 391540,
-      "name": "Undertale",
-      "playtime_minutes": 20,
-      "icon_hash": "2ce672b89b63ec1e70d2f12862e72eb4a33e9268"
     },
     {
       "appid": 1334000,
@@ -1688,7 +1688,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19764,
+      "playtime_minutes": 19765,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1728,11 +1728,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "OFFLINE",
+  "system_status": "ONLINE",
   "steam_level": 32,
   "account_value_usd": 1037,
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-19T00:17:35Z"
+  "updated_at": "2026-12-19T11:40:32Z"
 }
