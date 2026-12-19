@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,286h",
+  "total_hours": "2,287h",
   "games": [
     {
       "appid": 730,
@@ -192,7 +192,7 @@
     {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtime_minutes": 781,
+      "playtime_minutes": 811,
       "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
@@ -430,6 +430,12 @@
       "icon_hash": "3059e94fb89816fe1929a238ac2b55e8be348408"
     },
     {
+      "appid": 391540,
+      "name": "Undertale",
+      "playtime_minutes": 90,
+      "icon_hash": "2ce672b89b63ec1e70d2f12862e72eb4a33e9268"
+    },
+    {
       "appid": 584980,
       "name": "Late Shift",
       "playtime_minutes": 78,
@@ -512,12 +518,6 @@
       "name": "Pankapu",
       "playtime_minutes": 38,
       "icon_hash": "646b618afcddf400428cb3e77034be3eb1bbbf80"
-    },
-    {
-      "appid": 391540,
-      "name": "Undertale",
-      "playtime_minutes": 34,
-      "icon_hash": "2ce672b89b63ec1e70d2f12862e72eb4a33e9268"
     },
     {
       "appid": 2440510,
@@ -1734,5 +1734,5 @@
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-19T16:43:29Z"
+  "updated_at": "2026-12-19T20:05:33Z"
 }
