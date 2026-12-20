@@ -1,12 +1,12 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,287h",
+  "total_hours": "2,288h",
   "games": [
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19765,
+      "playtime_minutes": 19792,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -192,7 +192,7 @@
     {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtime_minutes": 832,
+      "playtime_minutes": 842,
       "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
@@ -1688,7 +1688,7 @@
     {
       "appid": 730,
       "name": "Counter-Strike 2",
-      "playtime_minutes": 19765,
+      "playtime_minutes": 19792,
       "icon_hash": "8dbc71957312bbd3baea65848b545be9eae2a355",
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
     },
@@ -1734,5 +1734,5 @@
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-20T08:38:00Z"
+  "updated_at": "2026-12-20T15:07:25Z"
 }
