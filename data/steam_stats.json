@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "total_games": 279,
-  "total_hours": "2,288h",
+  "total_hours": "2,289h",
   "games": [
     {
       "appid": 730,
@@ -184,16 +184,16 @@
       "icon_hash": "f6a576dc2d56a335da96b6a9525975ed397a15bb"
     },
     {
+      "appid": 431960,
+      "name": "Wallpaper Engine",
+      "playtime_minutes": 906,
+      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
+    },
+    {
       "appid": 3678970,
       "name": "TBH: Task Bar Hero",
       "playtime_minutes": 900,
       "icon_hash": "293a05477b85149969a15de321eb0ed066187f51"
-    },
-    {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "playtime_minutes": 853,
-      "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
       "appid": 1163550,
@@ -1728,11 +1728,11 @@
       "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/812140/header.jpg?t=1793886405"
     }
   ],
-  "system_status": "OFFLINE",
+  "system_status": "ONLINE",
   "steam_level": 69,
   "account_value_usd": 1029,
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-22T01:13:41Z"
+  "updated_at": "2026-12-22T07:50:11Z"
 }
