@@ -186,7 +186,7 @@
     {
       "appid": 431960,
       "name": "Wallpaper Engine",
-      "playtime_minutes": 990,
+      "playtime_minutes": 995,
       "icon_hash": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
     },
     {
@@ -1734,5 +1734,5 @@
   "account_value_list_usd": 3833,
   "account_value_priced_apps": 251,
   "account_value_region": "TR",
-  "updated_at": "2026-12-28T08:47:18Z"
+  "updated_at": "2026-12-28T19:52:32Z"
 }
